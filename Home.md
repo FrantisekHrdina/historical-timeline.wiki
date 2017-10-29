@@ -1,4 +1,4 @@
-# Project from PA156 Enterprise Java, FI MU
+## Project from PA156 Enterprise Java, FI MU
 ## Diagrams
 [Use case diagram](https://github.com/FrantisekHrdina/historical-timeline/blob/master/diagrams/uc.png) <br />
 [Class diagram](https://github.com/FrantisekHrdina/historical-timeline/blob/master/diagrams/cd.png) <br />
